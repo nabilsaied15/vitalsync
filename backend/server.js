@@ -6,4 +6,4 @@ res.json({ status: "ok", timestamp: new Date() });`napp.get("/api/user", (req, r
 app.get("/api/activities", (req, res) => {
 res.json([]);
 });
-app.listen(3000, () => console.log("VitalSync API on :3001"));
+app.listen(3000, () => console.log("VitalSync API on :5000"));
